@@ -96,7 +96,7 @@
 }
 ```
 * This time however the list itself is an object (`{` and `}`). This object has 2 key values.
-  * `version`: This is a number that specifies what version of customs list the list is using. This is option, but if its missing it will get treated as if its value was 1
+  * `version`: This is a number that specifies what version of customs list the list is using. This is optional, but if its missing it will get treated as if its value was 1
   * `list`: This is where the contents of a [Legacy formatted list](#legacy-format) would go in. You can add more key value pairs to each character, like in the list above, some have the `"filly"` key
   * `filters`: This the custom filters of the list. for more information read the Filters Documentation (Soon)
 
