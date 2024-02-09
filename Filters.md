@@ -2,6 +2,7 @@
   * text: This the text that you will see on the page
   * logic ([Documentation](#logic))
   * value: Default value when the list gets loaded. If true it will be checked and active when the list is loaded
+* The name of the key value pair in which the filter is contained doesn't really matter, its there to differentiate between each of the filters components, you can see an example at the bottom of the page
 
 # Logic
 There are 2 kinds of logics:
