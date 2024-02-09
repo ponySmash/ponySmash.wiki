@@ -1,7 +1,7 @@
 * Filters consist of 3 key value pairs:
-* text
-* logic ([Documentation](#logic))
-* value
+  * text
+  * logic ([Documentation](#logic))
+  * value
 
 
 # Logic
