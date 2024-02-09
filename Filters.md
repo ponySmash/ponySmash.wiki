@@ -1,22 +1,30 @@
-There are 2 kinds of filters:
+* Filters consist of 3 key value pairs:
+* text
+* logic ([Documentation](#logic))
+* value
+
+
+# Logic
+There are 2 kinds of logics:
 * Without argument
 * With Argument
 
-# Without Arguments
+## Without Arguments
 * These filters are very simple, they consist of 3 key value pairs.
   * `type`: What filter to use. has to be one of the possible values in the column **`Name`** from below
   * `charProp`: What property of a character to check for. Could literally be any valid key value pair in your character list. For example the `filly` property in [Customs lists modern format documentation](https://github.com/EXtremeExploit/ponySmash/wiki/Custom-Lists#modern-format-please-use-this)
   * `against`: What to check the filter against.
 
-## Available filters
+### Available filters
 | Name | Description | Example |
 | :--: | ----------- | ------- |
 | **equals** | Checks wherever the character property equals something | ```logic: { "type": "equals", "charProp": "gender", "against": "female" } ```.<br>In this case we can see that it checks if the property "gender" of a character is equal against the "female" string |
 | **notEquals** | Checks wherever the character property DOES NOT equal something | Same as above but inverted |
 
-# With Argument
+## With Argument
 * Filters with arguments are just like the ones without arguments, just with the only difference is that they need an extra key value pair. the `arg` key. These are also a bit more advanced, meaning they 
 
+### Available filters
 | Name | Argument | Description | Example |
 | :--: | -------- | ----------- | ------- |
 | **startsWith** | The text to check it starts with | Checks whetever the property of a character stars with a specific text in particular (the argument), this check later gets checked with `against`. This check only makes sense to check against `true` or `false` | ```logic: { "type": "startsWith", "charProp": "img", "arg": "characters/mane6", "against": true } ```.<br>In this case we can see that it checks if the property "img" starts with the text `"characters/mane6"` and that check is true(meaning it in fact does). If it was false the check would apply to characters which img **do not** start with the specified text |
