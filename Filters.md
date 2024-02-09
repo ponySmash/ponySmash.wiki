@@ -15,4 +15,9 @@ There are 2 kinds of filters:
 | **notEquals** | Checks wherever the character property DOES NOT equal something | Same as above but inverted |
 
 # With Argument
-TODO
+* Filters with arguments are just like the ones without arguments, just with the only difference is that they need an extra key value pair. the `arg` key. These are also a bit more advanced, meaning they 
+| Name | Argument | Description | Example |
+| :--: | -------- | ----------- | ------- |
+| **startsWith** | The text to check it starts with | Checks whetever the property of a character stars with a specific text in particular (the argument), this check later gets checked with `against`. This check only makes sense to check against `true` or `false` | TODO |
+| **endsWith** | The text to check it ends with | Checks whetever the property of a character ends with a specific text in particular (the argument), this check later gets checked with `against`. This check only makes sense to check against `true` or `false` | TODO | 
+| **includes** | The text to check is contained ANYWHERE on the property | Checks whetever the property of a character includes a specific text in particular (the argument) ANYWHERE ON THE PROPERTY, this check later gets checked with `against`. This check only makes sense to check against `true` or `false` | TODO | 
