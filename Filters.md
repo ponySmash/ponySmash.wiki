@@ -1,8 +1,7 @@
 * Filters consist of 3 key value pairs:
-  * text
+  * text: This the text that you will see on the page
   * logic ([Documentation](#logic))
-  * value
-
+  * value: Default value when the list gets loaded. If true it will be checked and active when the list is loaded
 
 # Logic
 There are 2 kinds of logics:
@@ -33,3 +32,44 @@ There are 2 kinds of logics:
 
 # Extras
 * **ALL TEXT** is case sensitive
+
+## Example:
+```json
+{
+    "version": 1,
+    "list": [
+        ...
+    ],
+    "filters": {
+        "showFemales": {
+            "text": "Show females",
+            "logic": {
+                "type": "equals",
+                "charProp": "gender",
+                "against": "female"
+            },
+            "value": true
+        },
+        "showMales": {
+            "text": "Show males",
+            "logic": {
+                "type": "equals",
+                "charProp": "gender",
+                "against": "male"
+            },
+            "value": true
+        },
+        "showRainbowDash": {
+            "text": "Show Rainbow Dash",
+            "logic": {
+                "type": "endsWith",
+                "charProp": "img",
+                "arg": "Rainbow_Dash.png"
+                "against": true
+            },
+            "value": true
+        }
+
+    }
+}
+```
