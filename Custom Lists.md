@@ -72,6 +72,21 @@
             "gender": "male"
         }
     ],
+    "extensions": {
+        "appleFamily": {
+            "list": "apples",
+            "filters": {
+                "noEqg": {
+                    "logic": {
+                        "type": "inList",
+                        "charProp": "name",
+                        "against": "eqg"
+                    },
+                    "value": false
+                }
+            }
+        }
+    },
     "filters": {
         "showUnderage": {
             "text": "Show underage",
@@ -109,7 +124,9 @@
 
     *   `list`: This is where the contents of a [Legacy formatted list](#legacy-format) would go in. You can add more key value pairs to each character, like in the list above, some have the `"filly"` key
 
-    *   `filters`: This is the custom filters of the list. Its an object in which each property is a filter, you can name them whatever you want, but the values should follow specific rules. For more information read the [Filters Documentation](https://github.com/EXtremeExploit/ponySmash/wiki/Filters)
+    *   `extensions`: This is used to make the custom list depend on another (built-in) list. Useful for expanding built-in lists or saving the work of having to add characters already in the game by hand in the list. For more information read the [Extensions Documentation](./Extensions)
+
+    *   `filters`: This is the custom filters of the list. Its an object in which each property is a filter, you can name them whatever you want, but the values should follow specific rules. For more information read the [Filters Documentation](./Filters)
 
 # General tips (applies to both kinds of lists)
 
